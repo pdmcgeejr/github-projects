@@ -1,2 +1,2 @@
 # projects
-PDMCGEEJR Public Projects
+PDMCGEEJR GitHub Public Projects
